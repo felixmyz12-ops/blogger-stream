@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='utf-8'/>
+  <title><data:blog.pageTitle/></title>
+  <b:skin><![CDATA[
+    body { background: #000; color: #fff; }
+  ]]></b:skin>
+  <link href='https://cdn.jsdelivr.net/gh/felixmyz12-ops/blogger-stream@main/style.css' rel='stylesheet'/>
+</head>
+<body>
+  <div class='header'>
+    <img class='header-banner' src='https://cdn.jsdelivr.net/gh/felixmyz12-ops/blogger-stream@main/assets/banner.jpg' alt='Comunidade_ottaku'/>
+  </div>
+  <b:section id='main' class='main'/>
+  <script src='https://cdn.jsdelivr.net/gh/felixmyz12-ops/blogger-stream@main/core.min.js' type='module'></script>
+</body>
+</html>

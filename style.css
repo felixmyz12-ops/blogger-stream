@@ -1,0 +1,29 @@
+/* Comunidade_ottaku - Tema Dark */
+body { 
+  background: #000000 !important; 
+  color: #fff !important;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+.header-banner {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: block;
+}
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+.avatar-option {
+  border: 3px solid #333;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.avatar-option:hover {
+  border-color: #FF0000;
+  transform: scale(1.05);
+}
